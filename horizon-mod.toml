@@ -1,6 +1,6 @@
 id = "jeremyseqsdamageindicators"
 name = "JeremySeq's Damage Indicators"
-version = "2.3.1"
+version = "2.3.1-26.3"
 authors = ["JeremySeq (original)", "ItsTheLemon (Horizon port)"]
 license = "MIT"
 api = "0.2"
@@ -11,8 +11,8 @@ credits = "Original mod: JeremySeq's Damage Indicators by JeremySeq, https://git
 homepage = "https://github.com/ItsTheLemon/horizon-damage-indicators"
 
 [native]
-game = "26.4.1"
-horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 # events/DamageHandler, damage_text/*, mixin/PlayerAttackMixin: they read the client's world.
