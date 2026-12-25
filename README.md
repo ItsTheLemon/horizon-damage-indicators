@@ -14,6 +14,7 @@ A port of the Fabric mod [JeremySeq's Damage Indicators](https://github.com/Jere
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [2.3.1-h1](https://github.com/ItsTheLemon/horizon-damage-indicators/releases/tag/v2.3.1-h1) | [jeremyseqsdamageindicators-2.3.1-h1.hmod](https://github.com/ItsTheLemon/horizon-damage-indicators/releases/download/v2.3.1-h1/jeremyseqsdamageindicators-2.3.1-h1.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [2.3.1](https://github.com/ItsTheLemon/horizon-damage-indicators/releases/tag/v2.3.1) | [jeremyseqsdamageindicators-2.3.1.hmod](https://github.com/ItsTheLemon/horizon-damage-indicators/releases/download/v2.3.1/jeremyseqsdamageindicators-2.3.1.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [2.3.1-26.3](https://github.com/ItsTheLemon/horizon-damage-indicators/releases/tag/v2.3.1-26.3) | [jeremyseqsdamageindicators-2.3.1-26.3.hmod](https://github.com/ItsTheLemon/horizon-damage-indicators/releases/download/v2.3.1-26.3/jeremyseqsdamageindicators-2.3.1-26.3.hmod) |
 
