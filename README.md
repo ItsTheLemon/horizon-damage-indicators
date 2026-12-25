@@ -8,7 +8,7 @@ A port of the Fabric mod [JeremySeq's Damage Indicators](https://github.com/Jere
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Damage numbers on three mobs](screenshots/hit.jpg)
+![Every hit shows its damage](screenshots/damage.gif)
 
 ## Download
 
@@ -50,11 +50,11 @@ This mod answers those questions on your screen. A red arrow around the crosshai
 
 Taken in game with this port, on Minecraft 26.4.1.
 
+![Damage numbers on two mobs](screenshots/numbers.jpg)
+*Damage numbers on two mobs*
+
 ![The arrow shows where the hit came from](screenshots/hurt.jpg)
 *The arrow shows where the hit came from*
-
-![After a harder hit](screenshots/blood.jpg)
-*After a harder hit*
 
 ## Settings
 
